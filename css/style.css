@@ -1,0 +1,681 @@
+@font-face {
+   font-family: 'Proxima Nova';
+    src: url('/fonts/proximanovabold.eot');
+    src: local('Proxima Nova-bold'), local('Proxima Nova-bold'),
+        url('/fonts/proximanovabold.eot') format('embedded-opentype'),
+        url('/fonts/proximanovabold.woff2') format('woff2'),
+        url('/fonts/proximanovabold.woff') format('woff');
+    font-weight: 700;
+    font-style: bold;
+    font-display: swap;
+}
+
+@font-face {
+   font-family: 'Proxima Nova';
+    src: url('/fonts/proximanovaregular.eot');
+    src: local('Proxima Nova-regular'), local('Proxima Nova-regular'),
+        url('/fonts/proximanovaregular.eot') format('embedded-opentype'),
+        url('/fonts/proximanovaregular.woff2') format('woff2'),
+        url('/fonts/proximanovaregular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+   font-family: 'Proxima Nova';
+    src: url('/fonts/proximanovalight.eot');
+    src: local('Proxima Nova-light'), local('Proxima Nova-light'),
+        url('/fonts/proximanovalight.eot') format('embedded-opentype'),
+        url('/fonts/proximanovalight.woff2') format('woff2'),
+        url('/fonts/proximanovalight.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+   font-family: 'El Messiri';
+    src: url('/fonts/ElMessiri-Bold.eot');
+    src: local('El Messiri-bold'), local('El Messiri-bold'),
+        url('/fonts/ElMessiri-Bold.eot') format('embedded-opentype'),
+        url('/fonts/ElMessiri-Bold.woff2') format('woff2'),
+        url('/fonts/ElMessiri-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: #162831;
+}
+
+html {
+    box-sizing: border-box;
+    background-color: #003538;
+    font-family: "Proxima Nova", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.text__color {
+    color: white;
+}
+
+/* --HEADER-- */
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    margin-bottom: 50px;
+}
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.nav {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar__list {
+    list-style: none;
+    font-size: 14px;
+    margin-right: 50px;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: white;
+}
+
+.header__button {
+    display: flex;
+    align-self: center;
+    padding: 9px 15px;
+    height: 40px;
+    border: 1px solid #018ABE;
+    border-radius: 3px;
+    font-size: 14px;
+    background-color: #018ABE;
+    cursor: pointer;
+    color: white;
+}
+
+.main__title {
+    align-self: center;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 100px;
+    font-size: 42px;
+    font-weight: 700px;
+    font-family: "El Messiri", sans-serif;
+}
+
+.main__title::before {
+    content: url('/img/hero__left_blue.png');
+    margin-right: 45px;
+
+}
+
+.main__title::after {
+    content: url('/img/hero__right_blue.png');
+    margin-left: 45px;
+}
+
+/* --MAIN-- */
+
+/* --HERO-- */
+
+.hero__container {
+    margin-bottom: 150px;
+}
+
+.hero__block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    width: 1296px;
+    height: 600px;
+    border-radius: 10px;
+}
+
+.hero__img {
+    background-image: url('/img/hero.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero__subtitle::before {
+    content: url('/img/hero__left.png');
+    margin-right: 66px;
+}
+
+.hero__subtitle::after {
+    content: url('/img/hero__right.png');
+    margin-left: 66px;
+}
+
+.hero__subtitle {
+    padding: 0;
+    margin: 0;
+    padding-top: 150px;
+    font-size: 24px;
+    font-family: "El Messiri", sans-serif;
+}
+
+.hero__title {
+    width: 500px;
+    padding: 0;
+    margin: 0;
+    padding-top: 40px;
+    text-align: center;
+    font-size: 64px;
+    font-family: "El Messiri", sans-serif;
+}
+
+/* --MAIN-- */
+
+/* --Sessions-- */
+
+.sessions__container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 150px;
+}
+
+.sessions__list {
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 20px;
+    min-width: 1296px;
+    margin: 0;
+    padding: 0;
+    font-family: "El Messiri", sans-serif;
+}
+
+.sessions__item {
+    display: flex;
+    align-items: end;
+    min-width: 416px;
+    height: 258px;
+    padding: 0 40px 20px 40px;
+    border-radius: 10px;
+    list-style: none;
+}
+
+.sessions__item:first-child {
+    grid-column: span 2;
+    /* первый элемент занимает 2 колонки */
+    grid-row: span 2;
+    /* первый элемент занимает 2 строки */
+    height: 540px;
+    /* 258px * 2 + 20px gap */
+}
+
+.img__item {
+    background-image: url('/img/sessions.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sessions__title {
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* --MAIN-- */
+
+/* --Reviews-- */
+
+.revievs__container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 150px;
+}
+
+.reviews__list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    gap: 40px;
+}
+
+.reviews__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    min-width: 30%;
+    min-height:  276px;
+    max-height: 100%;
+    background-color: #018ABE;
+    filter: brightness(60%);
+    border-radius: 10px;
+    list-style: none;
+    overflow-wrap: break-word;
+    padding: 40px 45px 40px;
+    margin-bottom: 60px;
+    
+}
+
+.reviews__item-active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 636px;
+    min-height: 350px;
+    filter: none;
+}
+
+.reviews__name {
+    align-self: start;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    margin-bottom: 20px;
+
+}
+
+.reviews__text {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 140%;
+}
+
+.reviews__phrase {
+    margin: 0;
+    padding: 0;
+    min-width: 416px;
+    font-size: 14px;
+}
+
+.claider__reviews {
+    display: flex;
+    justify-content: center;
+}
+
+.span__slaider {
+    margin-right: 20px;
+}
+
+.span__slaider {
+    opacity: 0.5;
+}
+
+.span__slaider:first-child {
+    opacity: 1;
+}
+
+.slaider__link {
+    cursor: pointer;
+}
+
+
+/* --MAIN-- */
+
+/* --aboutRitmStyle-- */
+
+.aboutRitmStyle__container {
+    display: flex;
+    flex-direction: column;
+    width: 1296px;
+    margin-bottom: 150px;
+}
+
+.aboutRitmstyle__item {
+    display: flex;
+    justify-content: center;
+    gap: 84px;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 100px;
+}
+
+.aboutRitmstyle__item:last-child {
+    margin: 0;
+}
+
+.aboutRitmstyle__par {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+.aboutRitmstyle__title {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 30px;
+    font-size: 24px;
+    line-height: 140%;
+}
+
+.aboutRitmstyle__text {
+
+    max-width: 470px;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 140%;
+}
+
+.aboutRitmStyle__list__phrase {
+    max-width: 470px;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 140%;
+}
+
+
+/* --MAIN-- */
+
+/* --pricing-- */
+
+.container__pricing {
+    display: flex;
+    flex-direction: column;
+    width: 1076px;
+    margin-bottom: 150px;
+
+}
+
+.pricing__block {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.pricing__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    margin: 0;
+    padding: 0;
+    gap: 31px;
+}
+
+.pricing__item {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.pricing__title {
+
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.pricing__price {
+
+    font-size: 18px;
+}
+
+.pricing__item::before {
+    content: url('/img/hero__left_blue.png');
+    margin-left: 20px;
+}
+
+.pricing__certificate-text {
+    margin: 0;
+    padding: 0;
+    font-size: 21px;
+    padding-top: 30px;
+    text-align: center;
+    font-family: "El Messiri", sans-serif;
+    font-weight: 700;
+}
+
+
+/* --MAIN-- */
+
+/* --MAPS-- */
+
+.container__maps {
+    display: flex;
+    flex-direction: row;
+}
+
+.maps__block {
+    margin-right: 48px;
+}
+
+.description__block {
+    color: white;
+}
+
+.description__maps, .description__maps__2 {
+    display: flex;
+    flex-direction: column;
+    
+    width: 392px;
+    height: 290px;
+    padding: 15px 45px 35px;
+    margin-bottom: 24px;
+    border-radius: 10px;
+    background-color: #018ABE;
+}
+
+.maps__heading {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-family: "El Messiri", sans-serif;
+    font-weight: 700;
+    color: white;
+}
+
+.block__text {
+    margin-bottom: 30px;
+}
+
+.maps__addres, .text__span {
+    margin-bottom: 21px;
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.maps__addres::before {
+    content: url(/img/Maps__vector__1.png);
+    margin-right: 5px;
+}
+
+.maps__addres:nth-child(1)::before {
+    content: url(/img/Maps__vector.png);
+    margin-right: 10px;
+}
+
+.text__span::before {
+    content: url(/img/Maps__vector__2.png);
+    margin-right: 10px;
+}
+
+.maps__bth {
+    width: 155px;
+    padding: 9px 15px 9px;
+    font-size: 13px;
+    font-weight: 700px;
+    border: 0;
+    border-radius: 3px;
+    color: #018ABE;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* --  FOOTER-- */
+
+.container__footer {
+    
+    padding-bottom: 10px;
+}
+
+.footer__block {
+    display: flex;
+    justify-content: space-between;
+    width: 1290px;
+    margin-top: 30px;
+}
+
+.footer__copyright {
+    font-size: 14px;
+}
+
+.footer__author {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* --MAIN-- */
+
+/* --newFormat-- */
+
+.news__date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 96px;
+    height: 30px;
+    margin-bottom: 45px;
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #018ABE;
+    font-weight: 700;
+}
+
+
+.newFormat__title {
+    font-family: "El Messiri", sans-serif;
+}
+
+.aboutRitmstyle__text {
+    font-family: "Proxima Nova", sans-serif;
+    font-weight: 300;
+}
+
+/* --MAIN-- */
+
+/* --BLOG-- */
+
+.blog__item {
+    padding: 50px;
+    border: 2px solid #018ABE;
+    border-radius: 20px;
+
+}
+
+.blog__excerpt {
+    margin-bottom: 40px;
+}
+
+
+.blog__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 134px;
+    height: 39px;
+    margin: 0;
+    margin-bottom: 45px;
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #018ABE;
+    font-family: "Proxima Nova", sans-serif;
+    font-weight: 700;
+}
+
+/* --MAIN-- */
+
+/* --news-- */
+
+.header__news {
+    border-bottom: 1px solid #fff;
+}
+
+.footer__news {
+    border-top: 1px solid #fff;
+}
+
+.news__container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 150px;
+}
+
+.news__list {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap: 20px;
+    min-width: 1296px;
+}
+
+.news__item {
+    min-width: 416px;
+    height: 258px;
+    padding: 0 40px 20px 40px;
+    border-radius: 10px;
+    list-style: none;
+}
+
+.news__date {
+    margin: 0;
+    padding: 0;
+    margin-top: 30px;
+    
+}
+
+.news__title {
+    height: 170px;
+    display: flex;
+    align-items: end;
+    margin: 0;
+    padding: 0;
+    font-family: "El Messiri", sans-serif;
+    font-weight: 700;
+}
